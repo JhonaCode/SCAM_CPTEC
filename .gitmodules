@@ -28,8 +28,10 @@
 
 [submodule "ccs_config"]
         path = ccs_config
-        url = https://github.com/ESMCI/ccs_config_cesm.git
-        fxDONOTUSEurl = https://github.com/ESMCI/ccs_config_cesm.git
+        #url = https://github.com/ESMCI/ccs_config_cesm.git
+        #fxDONOTUSEurl = https://github.com/ESMCI/ccs_config_cesm.git
+        url = https://github.com/JhonaCode/ccs_config_cesm.git
+        fxDONOTUSEurl = https://github.com/JhonaCode/ccs_config_cesm.git
 	fxtag = ccs_config_cesm1.0.101
         fxrequired = ToplevelRequired
 
